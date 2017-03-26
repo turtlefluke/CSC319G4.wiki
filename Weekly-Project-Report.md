@@ -1,4 +1,6 @@
 # Mountain Paths Project Report
+### Third week
+This week we developed our diagram for more efficiency and comfortable for coding, and we adding freshmen for future work. we created and uploaded Burn down chart, moreover we uploaded original coding files from material.At Last we write shedule work for our sophomore before give this project to freshmen.
 
 ### Second week
 
@@ -20,4 +22,5 @@ Atipar Sayanwisuttikam - Write backlog report and project report
 
 15-03-2017
 - Group Meeting
+
 
