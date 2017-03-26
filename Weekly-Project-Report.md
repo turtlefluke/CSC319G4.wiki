@@ -2,7 +2,7 @@
 
 ### Second week
 
-This week we continue doing our work. Firstly, we've created various diagrams for our project. Second, we've made a burndown chart. Lastly, we've consulted how the project will be.
+This week we continue doing our work. Firstly, we've created various diagrams for our project. Second, we've made a burndown chart. Lastly, we've sent A+D report of our project to professor.
 
 ### First week
 
