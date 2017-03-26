@@ -1,4 +1,9 @@
 # Mountain Paths Project Report
+
+### Second week
+
+This week we continue doing our work. Firstly, we've created various diagrams for our project. Second, we've made a burndown chart. Lastly, we've consulted how the project will be.
+
 ### First week
 
 This is the first week of our project. According to circumstances, we didn't do anything much to our project.
