@@ -1,1 +1,1 @@
-Do nothing
+We meet with csc105 group member and explain  about the project and their duty
