@@ -4,9 +4,9 @@ Notice: The data is related to Git Project
 
 | Backlog Card        | Date           | Action  | By
 | -------------       |:-------------: | :-----:  | :-----:
-| Class Diagram            | 19-03-2017  | Created in Backlog  | Atipar Sayanwisuttikam
-| Sequence Diagram            | 19-03-2017       | Created in Backlog     | Atipar Sayanwisuttikam
-| Use Case Diagram       | 19-03-2017       | Created in Backlog      | Atipar Sayanwisuttikam
+| Class Diagram            | 17-03-2017  | Created in Backlog  | Atipar Sayanwisuttikam
+| Sequence Diagram            | 17-03-2017       | Created in Backlog     | Atipar Sayanwisuttikam
+| Use Case Diagram       | 18-03-2017       | Created in Backlog      | Atipar Sayanwisuttikam
 | Class Diagram            | 22-03-2017  | Moved to Doing	  | Patcharapol Thanasuttawong
 | Sequence Diagram            | 22-03-2017       | Moved to Doing	    | Natthanun Puntanee
 | Use Case Diagram       | 23-03-2017       | Moved to Doing	     | Patcharapol Thanasuttawong
