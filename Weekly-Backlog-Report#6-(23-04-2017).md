@@ -1,4 +1,6 @@
 # Burndown Chart
+![](http://i.imgur.com/PW3mrwO.png)
+
 | Day        | Sprint           | Date  | Add | Done/Archived | Remain
 | :---------:|:---------------: |:-----:|:---:| :-----------: | :-----:
 | 0          | 6                | 18-04-2017  | 0 | 1 | 4
