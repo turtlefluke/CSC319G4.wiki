@@ -1,5 +1,5 @@
 # Burndown Chart
-![](http://i.imgur.com/PW3mrwO.png)
+![](http://i.imgur.com/G1XlHBw.png)
 
 | Day        | Sprint           | Date  | Add | Done/Archived | Remain
 | :---------:|:---------------: |:-----:|:---:| :-----------: | :-----:
